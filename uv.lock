@@ -283,7 +283,7 @@ dependencies = [
 requires-dist = [
     { name = "pip", specifier = "==26.2.2" },
     { name = "pulumi", specifier = "==3.272.0" },
-    { name = "pulumi-alicloud", specifier = "==4.0.0" },
+    { name = "pulumi-alicloud", specifier = "==4.0.2" },
     { name = "pulumi-aws", specifier = "==7.51.1" },
     { name = "pulumi-azure-native", specifier = "==3.29.0" },
     { name = "pulumi-containerregistry", specifier = "==0.0.20" },
@@ -343,16 +343,16 @@ wheels = [
 
 [[package]]
 name = "pulumi-alicloud"
-version = "4.0.0"
+version = "4.0.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "packaging" },
     { name = "pulumi" },
     { name = "semver" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/41/39/4c0635d2626e7f7e7aca92dd6f8e1a5ae2e74b64aa29cc8b9650c4d8ef45/pulumi_alicloud-4.0.0.tar.gz", hash = "sha256:367bfb408ae7dda40471767f5d42aed74b7e5ea73ca762751358ee2eec620ee4", size = 6189705, upload-time = "2026-10-20T20:10:14.969Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/86/3f/b4c4db4923d06b37f36ff73dcdc255d9b3f6330d3f69148ec660b6bfa272/pulumi_alicloud-4.0.2.tar.gz", hash = "sha256:2a5f63050fffc210ad576ef9a06061d6f3e05d14015f029a2eac67cd59291f3b", size = 6400340, upload-time = "2026-12-24T12:26:03.485Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/47/ca/990df36638c362a3189a68a583c345c8648a6aaeb9836a7df27f52e7c5c1/pulumi_alicloud-4.0.0-py3-none-any.whl", hash = "sha256:1563e1d73ce4a735e84e5b138ee75a962c90d91564163f5f68ab7a7151e39880", size = 8855007, upload-time = "2026-10-20T20:10:11.751Z" },
+    { url = "https://files.pythonhosted.org/packages/85/af/f3d0ca4673d66337b6b7732bc155388eac929621dca3d03402c6425f4513/pulumi_alicloud-4.0.2-py3-none-any.whl", hash = "sha256:7fba4e9b446b46f18051e8415be4729e167ba2c0c0709a9ed210e0b79544b43f", size = 9053388, upload-time = "2026-12-24T12:26:00.914Z" },
 ]
 
 [[package]]
